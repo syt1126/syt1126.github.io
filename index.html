@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="宋逸涛的个人作品集。计算机教学、Lecture Studio、Campus Engineer、StarLink Pro 和计算机视觉项目。">
+  <meta name="theme-color" content="#0b1013">
+  <title>Yitao Song — Portfolio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./site.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="header" id="top">
+    <div class="shell bar">
+      <a class="brand" href="#top" aria-label="Yitao Song 首页"><span class="monogram" aria-hidden="true">YS</span><span>Yitao Song<small>宋逸涛</small></span></a>
+      <nav aria-label="页面导航">
+        <a href="#work">作品</a>
+        
+        <a href="https://github.com/syt1126">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+      <button class="theme" type="button" aria-label="切换到浅色模式" title="切换外观" hidden><span aria-hidden="true">◐</span></button>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+  <main class="shell" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="intro">
+        <p class="eyebrow"><span class="indicator"></span> COMPUTER SCIENCE &amp; LEARNING</p>
+        <h1 id="hero-title">Yitao <span>Song.</span></h1>
+        <h2>教育产品与软件开发</h2>
+        <p class="lede">从备课工具到 Unity 教学游戏，从视觉识别到天文控制。</p>
+        <div class="actions"><a class="primary" href="#work">探索项目 <span aria-hidden="true">↘</span></a></div>
+      </div>
+      <div class="instrument">
+        <div class="instrument-head"><span><i></i> PROJECT EXPLORER</span><span>YS / PORTFOLIO</span></div>
+        <div class="screen">
+          <canvas id="scene" aria-hidden="true"></canvas>
+          <div class="axis" aria-hidden="true"><span>+</span><span>+</span><span>+</span><span>+</span></div>
+          <p class="scene-kind" id="scene-kind">01 / DESKTOP SOFTWARE</p>
+          <div class="scene-info" aria-live="polite">
+            <h3 id="scene-title">Lecture Studio</h3>
+            <a id="scene-link" href="#lecture">查看项目 <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+        <div class="switches" role="group" aria-label="切换项目可视化">
+          <button type="button" data-scene="0" aria-pressed="true"><b>01</b> 备课</button>
+          <button type="button" data-scene="1" aria-pressed="false"><b>02</b> 教学游戏</button>
+          <button type="button" data-scene="2" aria-pressed="false"><b>03</b> 天文控制</button>
+          <button type="button" data-scene="3" aria-pressed="false"><b>04</b> 视觉识别</button><button type="button" data-scene="4" aria-pressed="false"><b>05</b> 求职</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <div><p class="eyebrow">SELECTED PROJECTS</p><h2 id="work-title">代表项目</h2></div>
+        <div class="filters" role="group" aria-label="筛选项目" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="education" aria-pressed="false">教育产品</button>
+          <button type="button" data-filter="engineering" aria-pressed="false">工程项目</button>
+        </div>
+      </div>
+      <div class="work">
+        <article class="project" id="lecture" data-category="education">
+          <div class="project-index"><span>01</span><span>DESKTOP SOFTWARE</span></div>
+          <div><h3>Lecture Studio</h3><p>教师可以边看原课件边改讲稿，为同一页比较不同开场，再把教学材料做成可编辑的课堂 PowerPoint。</p>
+          <details><summary>查看设计细节</summary><p>以一张只写了「第 3 座」的电影票开场。让两位学生各指一把椅子，再追问票上还缺什么。课堂实例展示了怎样由问题引出行与列，再把开场写回讲稿。</p></details></div>
+          <a class="project-link" href="https://github.com/syt1126/lecture-studio#readme">产品演示 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project" id="campus" data-category="education">
+          <div class="project-index"><span>02</span><span>UNITY / C#</span></div>
+          <div><h3>Campus Engineer</h3><p>一间空教室为何还在耗电？学生在虚拟校园读取传感器、调整控制规则，用反例验证节能方案。</p>
+          <details><summary>查看设计细节</summary><p>玩家可以检验「全部关闭」在什么条件下会出错。项目保存规则、实验轨迹和观察记录，让教师能回看学生怎样修正判断。</p></details></div>
+          <a class="project-link" href="https://github.com/syt1126/campus-engineer">源码与试玩 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project" id="starlink" data-category="engineering">
+          <div class="project-index"><span>03</span><span>PYTHON / ESP32</span></div>
+          <div><h3>StarLink Pro</h3><p>用 Astrometry.net 解析拍到的天区，用 UDP 把目标坐标送到 M5Stack 双轴控制器。</p>
+          <details><summary>查看设计细节</summary><p>观测端用 Python 和 Flet 实现，硬件端负责接收坐标和控制舵机。<a href="https://github.com/syt1126/StarLink_pro">查看硬件端 ↗</a></p></details></div>
+          <a class="project-link" href="https://github.com/syt1126/StarLink-Pro-app">观测控制台 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project" id="birds" data-category="engineering">
+          <div class="project-index"><span>04</span><span>YOLOV8 / GRADIO</span></div>
+          <div><h3>Bird Recognizer</h3><p>香港教育大学课程项目。从图像标注做到模型训练和网页演示，识别六种常见鸟类并标出位置。</p>
+          <details><summary>查看设计细节</summary><p>上传照片后能查看预测类别、方框及置信度。网页用 Gradio 搭建。</p></details></div>
+          <a class="project-link" href="https://github.com/syt1126/Bird-Recognizer">模型与源码 <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project" id="copilot" data-category="engineering">
+          <div class="project-index"><span>05</span><span>WINDOWS APP</span></div>
+          <div><h3>HK Copilot</h3><p>为香港及深圳求职者制作的工具，把找职位、筛选岗位和准备申请资料放进同一个工作区。已制作 Windows 试用版。</p>
+          <details><summary>查看设计细节</summary><p>先从不同来源找到职位，再根据岗位条件决定优先级，把想申请的机会留在同一个列表里继续跟进。</p></details></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section education" id="education" aria-label="教育背景"><p>香港教育大学</p></section>
+  </main>
+  <footer class="shell footer"><span>Yitao Song · syt1126</span><a href="https://github.com/syt1126">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>
+
+
